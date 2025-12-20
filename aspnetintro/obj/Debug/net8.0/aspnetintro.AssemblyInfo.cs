@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("aspnetintro")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c81ce46f08d314acb3f76062a4f020bc2d8be01b")]
 [assembly: System.Reflection.AssemblyProductAttribute("aspnetintro")]
 [assembly: System.Reflection.AssemblyTitleAttribute("aspnetintro")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

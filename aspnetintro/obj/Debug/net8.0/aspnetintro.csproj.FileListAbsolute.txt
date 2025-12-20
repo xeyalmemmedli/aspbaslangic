@@ -26,3 +26,6 @@ C:\Users\user\Desktop\aspnetbaslangic\aspnetintro\obj\Debug\net8.0\refint\aspnet
 C:\Users\user\Desktop\aspnetbaslangic\aspnetintro\obj\Debug\net8.0\aspnetintro.pdb
 C:\Users\user\Desktop\aspnetbaslangic\aspnetintro\obj\Debug\net8.0\aspnetintro.genruntimeconfig.cache
 C:\Users\user\Desktop\aspnetbaslangic\aspnetintro\obj\Debug\net8.0\ref\aspnetintro.dll
+C:\Users\user\Desktop\aspnetbaslangic\aspnetintro\obj\Debug\net8.0\aspnetintro.sourcelink.json
+C:\Users\user\Desktop\aspnetbaslangic\aspnetintro\obj\Debug\net8.0\aspnetintro.RazorAssemblyInfo.cache
+C:\Users\user\Desktop\aspnetbaslangic\aspnetintro\obj\Debug\net8.0\aspnetintro.RazorAssemblyInfo.cs
